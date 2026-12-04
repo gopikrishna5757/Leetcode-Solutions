@@ -15,7 +15,7 @@ class Solution {
                 high=mid-1;
             }
         }
-        System.out.println("asdfg");
+    
         
     return ans;}
 }

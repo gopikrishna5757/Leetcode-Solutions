@@ -16,11 +16,11 @@
 class Solution {
     public TreeNode constructMaximumBinaryTree(int[] nums) {
         int  n= nums.length;
-        return construct(nums,0,n-1,n);
+        return construct(nums,0,n-1);
 
         
     }
-    public static TreeNode construct(int[] nums,int left,int right,int n){
+    public static TreeNode construct(int[] nums,int left,int right){
         if(left>right) return null;
         if(right==left) return new TreeNode(nums[left]);
         int max=nums[left],ind=left;
@@ -31,8 +31,8 @@ class Solution {
             }
         }
         TreeNode root= new TreeNode(max);
-        root.left=construct(nums,left,ind-1,n);
-        root.right=construct(nums,ind+1,right,n);
+        root.left=construct(nums,left,ind-1);
+        root.right=construct(nums,ind+1,right);
         return root;
     }
 }

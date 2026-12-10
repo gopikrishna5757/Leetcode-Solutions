@@ -7,11 +7,10 @@ class Solution {
         }
         n= operations.length;
         for(int i=0;i<n;i++){
-         
-                nums[map.get(operations[i][0])]=operations[i][1];
-                map.put(operations[i][1],map.get(operations[i][0]));
-          
-           
+            int ind=map.get(operations[i][0]);
+            nums[ind]=operations[i][1];
+            map.remove(operations[i][0]);
+            map.put(operations[i][1],ind);     
         }
         
     return nums;}

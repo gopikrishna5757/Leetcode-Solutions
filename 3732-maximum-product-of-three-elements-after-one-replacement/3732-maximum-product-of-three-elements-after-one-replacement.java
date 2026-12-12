@@ -18,10 +18,10 @@ class Solution {
             }
         }
         long ans = 1L*(-100000)*min1*max1;
-        ans=Math.max(ans,1L*(-100000)*min1*min2);
+        
         ans=Math.max(ans,1L*(100000)*min1*min2);
-        ans=Math.max(ans,1L*(100000)*min1*max1);
-        ans=Math.max(ans,1L*(-100000)*max1*max2);
+        
+       
         ans=Math.max(ans,1L*(100000)*max1*max2);
         return ans;}
         

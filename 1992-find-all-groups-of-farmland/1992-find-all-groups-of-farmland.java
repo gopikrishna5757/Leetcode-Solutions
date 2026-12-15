@@ -31,11 +31,7 @@ class Solution {
                 } 
             }
         }
-        int k=0;
-        int[][] res= new int[c][4];
-        for(int[] ans:ll){
-            res[k++]=ans;
-        }
+       
         
-    return res;}
+      return ll.toArray(new int[ll.size()][]);}
 }

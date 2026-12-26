@@ -9,12 +9,6 @@ class Solution {
                 a[l]=false;
             }
         }
-        int c=0;
-        for(boolean i:a){
-            if(i){
-              c++;
-            }
-        }
         bulbs.clear();
         for(int i=1;i<101;i++){
             if(a[i]) bulbs.add(i);

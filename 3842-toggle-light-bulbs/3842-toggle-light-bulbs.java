@@ -1,23 +1,23 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        int[] a= new int[101];
+        boolean[] a= new boolean[101];
         for(int l:bulbs){
-            if(a[l]==0){
-                a[l]=1;
+            if(!a[l]){
+                a[l]=true;
             }
             else{
-                a[l]=0;
+                a[l]=false;
             }
         }
         int c=0;
-        for(int i:a){
-            if(i==1){
+        for(boolean i:a){
+            if(i){
               c++;
             }
         }
         bulbs.clear();
         for(int i=1;i<101;i++){
-            if(a[i]==1) bulbs.add(i);
+            if(a[i]) bulbs.add(i);
         }
 
         

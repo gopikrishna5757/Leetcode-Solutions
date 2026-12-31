@@ -516,6 +516,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/gopikrishna5757/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [2285-maximum-total-importance-of-roads](https://github.com/gopikrishna5757/Leetcode-Solutions/tree/master/2285-maximum-total-importance-of-roads) |
 ## Newton's Method
 |  |
